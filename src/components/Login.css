@@ -301,3 +301,48 @@
     margin-bottom: 42px;
   }
 }
+
+/* SIGN UP / SIGN IN SWITCH */
+.login-switch {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 13px;
+  margin-top: 24px;
+}
+
+.login-switch-button {
+  background: none;
+  border: none;
+  color: #60a5fa;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.login-switch-button:hover {
+  color: #93c5fd;
+  text-decoration: underline;
+}
+
+/* REGISTRATION SUCCESS MESSAGE */
+.login-success {
+  color: #86efac;
+  background: rgba(34, 197, 94, 0.1);
+  border: 1px solid rgba(34, 197, 94, 0.3);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+/* RESPONSIVE SIGN UP */
+@media (max-width: 480px) {
+  .login-card {
+    max-width: 100%;
+  }
+
+  .login-switch {
+    font-size: 12px;
+  }
+}
